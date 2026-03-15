@@ -69,7 +69,7 @@ Dashboard example:
 Clone the repository:
 
 ```bash
-git clone https://github.com/seu-usuario/nome-do-repositorio.git
+git clone https://github.com/everton65/livraria-sales-analysis.git
 ```
 
 Enter the project directory:
